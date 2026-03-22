@@ -1,0 +1,9 @@
+node_modules/
+.next/
+dist/
+build/
+pnpm-lock.yaml
+.DS_Store
+tsconfig.tsbuildinfo
+backend/.env
+frontend/.env

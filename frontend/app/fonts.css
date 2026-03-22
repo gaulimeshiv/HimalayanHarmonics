@@ -1,0 +1,52 @@
+/* ==================== HIP HOP FONTS ==================== */
+@font-face {
+    font-family: 'Painterz';
+    src: url('/fonts/hiphopfonts/Painterz.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+  @font-face {
+    font-family: 'UrbanDecay';
+    src: url('/fonts/hiphopfonts/urban decay.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+  @font-face {
+    font-family: 'HipHopCursive';
+    src: url('/fonts/hiphopfonts/Hiphopcursive.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+  /* ==================== METAL / PUNK FONTS ==================== */
+  @font-face {
+    font-family: 'NuttyNoises';
+    src: url('/fonts/metalfonts/Nutty Noises.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+  @font-face {
+    font-family: 'Blackbook3rd';
+    src: url('/fonts/metalfonts/Blackbook 3rd.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+  @font-face {
+    font-family: 'Mamboobubble';
+    src: url('/fonts/metalfonts/Mamboobubble-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+  /* ==================== SPECIAL TITLE FONT ==================== */
+  @font-face {
+    font-family: 'SFGrungeBoldItalic';
+    src: url('/fonts/title/SF Grunge Sans Bold Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+  }
+  
